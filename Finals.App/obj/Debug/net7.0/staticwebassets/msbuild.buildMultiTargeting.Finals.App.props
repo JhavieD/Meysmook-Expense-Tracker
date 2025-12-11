@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Finals.App.props" />
+</Project>

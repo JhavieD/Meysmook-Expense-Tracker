@@ -1,0 +1,8 @@
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.csproj.AssemblyReference.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.AssemblyInfoInputs.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.AssemblyInfo.cs
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.csproj.CoreCompileInputs.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.RazorAssemblyInfo.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.App\obj\Debug\net7.0\App.App.RazorAssemblyInfo.cs

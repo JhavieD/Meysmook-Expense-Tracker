@@ -1,0 +1,42 @@
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.deps.json
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.runtimeconfig.json
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.dll
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.pdb
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.AssemblyReference.cache
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfoInputs.cache
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfo.cs
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.CoreCompileInputs.cache
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.dll
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\refint\App.Datamodel.dll
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.pdb
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.genruntimeconfig.cache
+C:\Users\jhavie\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\ref\App.Datamodel.dll
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.deps.json
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.runtimeconfig.json
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.dll
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.pdb
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.AssemblyReference.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfoInputs.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfo.cs
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.CoreCompileInputs.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.dll
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\refint\App.Datamodel.dll
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.pdb
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.genruntimeconfig.cache
+C:\Users\Cyrus Cabrera\source\repos\Finals.Project\App.Datamodel\obj\Debug\net7.0\ref\App.Datamodel.dll
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.deps.json
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.runtimeconfig.json
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.dll
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\bin\Debug\net7.0\App.Datamodel.pdb
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.AssemblyReference.cache
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfoInputs.cache
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.AssemblyInfo.cs
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.csproj.CoreCompileInputs.cache
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.dll
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\refint\App.Datamodel.dll
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.pdb
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\App.Datamodel.genruntimeconfig.cache
+C:\Users\jhavie\Desktop\Finals.Project\App.Datamodel\obj\Debug\net7.0\ref\App.Datamodel.dll
